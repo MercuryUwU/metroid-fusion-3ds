@@ -1,0 +1,5 @@
+Build: devkitARM + libctru/citro2d/citro3d, makerom, bannertool, cmake, ninja.
+1. git clone https://github.com/kalasyan/metroid-fs-recomp ; git checkout 62c52f444a172998801141d35a9b74e253d11e7c
+2. python3 gba3ds/apply.py <checkout>     adds the 3DS host and its patches (run once, on a clean checkout)
+3. gba3ds/build.sh fs shows the cmake and ninja calls. Edit the paths at its top first.
+gba3ds/m32.sh builds the 32-bit PC test version.
