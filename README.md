@@ -12,7 +12,7 @@ Donations are very much appreciated, but never required: ☕ [ko-fi.com/mercuryu
 
 ## Download
 
-- [Download 1.0 from Releases](../../releases/latest): `MetroidFusion-3DS-v1.0.zip` has the `.cia` for FBI and the `.3dsx` for the Homebrew Launcher.
+- [Download 1.0 (.zip)](https://github.com/MercuryUwU/metroid-fusion-3ds/releases/download/v1.0/MetroidFusion-3DS-v1.0.zip): it has the `.cia` for FBI and the `.3dsx` for the Homebrew Launcher.
   SHA-256 `34972ae28087846724ee61b1da917f33a9d5f719bd31bab7a71aa06954958316`
 
 **No ROM is included.** You need your own copy: Metroid Fusion (USA), 8 MB, sha1 `ca33f4348c2c05dd330d37b97e2c5a69531dfe87`.
