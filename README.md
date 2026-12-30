@@ -12,14 +12,15 @@ Donations are very much appreciated, but never required: ☕ [ko-fi.com/mercuryu
 
 ## Download
 
-There is no ready-made download. This repository has the source code of the 3DS port, and you build the app with your own copy of the game: see [source/BUILD.txt](source/BUILD.txt).
+- [Download 1.0 from Releases](../../releases/latest): `MetroidFusion-3DS-v1.0.zip` has the `.cia` for FBI and the `.3dsx` for the Homebrew Launcher.
+  SHA-256 `34972ae28087846724ee61b1da917f33a9d5f719bd31bab7a71aa06954958316`
 
 **No ROM is included.** You need your own copy: Metroid Fusion (USA), 8 MB, sha1 `ca33f4348c2c05dd330d37b97e2c5a69531dfe87`.
 
 ## Install
 
 Your New 3DS, New 3DS XL or New 2DS XL needs custom firmware (Luma3DS).
-1. Build the `.cia` or `.3dsx` (see [source/BUILD.txt](source/BUILD.txt)).
+1. Unzip the download.
 2. Put your ROM (any file name) in `/3ds/MetroidFusion/` on the SD card.
 3. Install the `.cia` with FBI, or start the `.3dsx` from the Homebrew Launcher.
 
